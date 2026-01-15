@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Alarm_Clock" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@android:color/holo_blue_dark</item>
+        <item name="colorPrimaryVariant">@android:color/holo_blue_light</item>
+    </style>
+
+    <style name="Theme.Alarm_Clock.FullScreen" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+    </style>
+
+    <style name="MyTimePickerTheme" parent="ThemeOverlay.AppCompat.Light">
+        <item name="android:background">#000000</item>
+        <item name="android:textColor">#FFF800</item>
+        <item name="android:textColorPrimary">#FFF800</item>
+        <item name="colorAccent">#000000</item>
+        <item name="colorControlActivated">#FFF800</item>
+        <item name="colorControlHighlight">#FF7F00</item>
+    </style>
+</resources>
